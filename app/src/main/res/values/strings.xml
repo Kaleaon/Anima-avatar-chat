@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Anima</string>
+    <string name="nav_stage">Stage</string>
+    <string name="nav_assets">Assets</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_studio">Studio</string>
+    <string name="cd_voice_toggle">Toggle hands-free voice chat</string>
+    <string name="cd_barge_in">Interrupt avatar speech</string>
+    <string name="cd_vision_toggle">Toggle camera vision mode</string>
+    <string name="cd_capture_vision">Capture camera snapshot for avatar</string>
+    <string name="cd_expressions_toggle">Toggle expression pad deck</string>
+    <string name="cd_rig_inspector">Open 3D rig morph target inspector</string>
+    <string name="cd_send_message">Send message to companion</string>
+    <string name="cd_import_model">Import custom 3D model file</string>
+    <string name="cd_import_voice">Import custom voice pack</string>
+    <string name="cd_vault_lock">Lock or unlock private memory vault</string>
+    <string name="cd_add_persona">Create new AI persona</string>
+    <string name="cd_add_memory">Add new encrypted memory fact</string>
+    <string name="cd_add_provider">Add custom AI provider</string>
+    <string name="hint_message_input">Message or speak to your companion…</string>
+    <string name="error_empty_input">Enter a message or speak to start.</string>
+</resources>

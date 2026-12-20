@@ -1,0 +1,6 @@
+{
+  "name": "Anima",
+  "description": "Self-hosted 3D AI avatar companion with offline voice, lip-sync, camera vision, encrypted memory vault, custom rigged models and voice packs, multi-provider AI routing, and KTheme customizable layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
